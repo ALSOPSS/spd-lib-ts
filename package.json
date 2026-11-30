@@ -1,6 +1,6 @@
 {
   "name": "spd-lib",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "description": "SPD (Secure Packaged Data) — a compressed, post-quantum-hardened encrypted data format, portable across Node.js, browsers, Deno, and Bun. Supports chunked internet transfer, large-file streaming (>2 GB), Argon2id key derivation, XChaCha20-Poly1305 AEAD, and HMAC-SHA3-512 authentication.",
   "type": "module",
   "main": "dist/index.js",
@@ -105,5 +105,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ALSOPSS/spd-lib-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ALSOPSS/spd-lib-ts/issues"
   }
 }

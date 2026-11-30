@@ -1018,6 +1018,7 @@ spd.destroy();
 
 | npm version | SPD format version | Notes |
 |---|---|---|
+| 2.2.0 | v29 | Strict mode refuses unpinned clients; PSKs must be exactly 32 bytes; npm page links the repository. Same v29 wire format. |
 | 2.1.1 | v29 | Bug fixes: trailing bytes after the JSON container are rejected; `loadFromFile`/`loadFromFileStreaming` sniff the format and open either; `verifyKey` on `loadFromString`/`loadFromChunks`; corrected ECC repair claim. Same v29 wire format. |
 | 2.1.0 | v29 | `SPDRecipient` (MLKEM768-X25519 envelopes), composite ML-DSA-65+Ed25519 signatures, keyed `SPDy` index tail, opt-in unlock cache, `setWrapKeyProfile`, verified `repairBitRot`, atomic key rotation, `SPEC.md`; default `'high'` profile drops the scrypt chain (several× faster unlocks); three internal audit passes with regression tests; Rust implementation. Same v29 wire format. |
 | 2.0.1 | v29 | ESM-only (no CJS `require()`); no `libsodium-wrappers` dependency (pure-JS `@noble/ciphers` AEAD, from-spec KX); no `Buffer` in the core library; `SPDLegacy` and `getSodium()` removed; native `zlib` for the Node build and native `CompressionStream` for the browser build (no `fflate`); `hash-wasm` WASM Argon2id tier added between the native addon and the pure-JS fallback; 11 non-functional "security" methods removed and six no-benefit utilities marked `@deprecated` (honesty pass — no behavior or wire-format change). See the design notes under [Install](#install). Same v29 wire format as 1.4.0 — no file-format changes. |

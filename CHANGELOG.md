@@ -4,7 +4,7 @@ All notable changes to `spd-lib` are documented here. SPD *format* versions
 (v24–v29) are separate from the npm package version and are not
 cross-compatible; see the table in [README.md](./README.md#versioning).
 
-## Unreleased
+## 2.2.0 — 2026-11-30
 
 No wire-format change.
 
@@ -19,6 +19,8 @@ No wire-format change.
 - **Docs.** The `SPDTransport` and `SPDHandshake` headers now describe the
   derivation the code uses (concatenated hybrid IKM, HMAC-SHA3-512 HKDF,
   `spd-hs-session-v2`, the V2 signed transcript).
+- **Package links.** The npm page now links the homepage, the public GitHub
+  repository and its issue tracker.
 
 ## 2.1.1 — 2026-10-28
 
